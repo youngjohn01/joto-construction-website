@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Request a Construction Quote | JOTO Construction Company Ltd</title>
+
+    <meta name="description" content="Request a quotation from JOTO Construction Company Ltd for building construction, renovations, remodelling and building materials supply in Yenagoa, Bayelsa State.">
+
+    <meta name="keywords" content="construction quote Bayelsa, building cost Yenagoa, renovation quotation, construction materials supply">
+
+    <meta name="author" content="JOTO Construction Company Ltd">
+
+    <meta name="robots" content="index, follow">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            <img src="images/logo.jpeg" alt="JOTO Construction Logo">
+
+            <div class="logo-text">
+                <h2>JOTO</h2>
+                <span>CONSTRUCTION COMPANY LTD</span>
+            </div>
+        </a>
+
+        <nav class="navbar" id="navbar">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+            <a href="quote.html" class="quote-btn">Get a Quote</a>
+        </nav>
+
+        <button class="menu-btn" id="menu-btn" aria-label="Open navigation">
+            ☰
+        </button>
+
+    </header>
+
+
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+
+        <div>
+            <span>LET'S DISCUSS YOUR PROJECT</span>
+
+            <h1>Request a Quote</h1>
+
+            <p>
+                Tell us about your project and let us explore
+                the right construction solution for you.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- QUOTE INTRODUCTION -->
+    <section class="quote-intro">
+
+        <span class="section-label">GET STARTED</span>
+
+        <h2>Let's Bring Your Project to Life</h2>
+
+        <p>
+            Whether you are planning a new building,
+            renovating an existing property or sourcing
+            construction materials, provide us with your
+            project details below.
+        </p>
+
+    </section>
+
+
+    <!-- QUOTE FORM SECTION -->
+    <section class="quote-section">
+
+        <div class="quote-info">
+
+            <span class="section-label">JOTO CONSTRUCTION</span>
+
+            <h2>Tell Us What You Need</h2>
+
+            <p>
+                Every project begins with a conversation.
+                Share your requirements with us so we can
+                better understand your expectations.
+            </p>
+
+            <div class="quote-info-item">
+                <h3>Our Services</h3>
+                <p>Building Construction</p>
+                <p>Renovations & Remodeling</p>
+                <p>Building Materials Supply</p>
+            </div>
+
+            <div class="quote-info-item">
+                <h3>Phone / WhatsApp</h3>
+                <p>07062986830</p>
+            </div>
+
+            <div class="quote-info-item">
+                <h3>Location</h3>
+                <p>Yenagoa, Bayelsa State, Nigeria</p>
+            </div>
+
+        </div>
+
+
+        <!-- FORM -->
+        <div class="quote-form-container">
+
+            <h2>Project Information</h2>
+
+            <form id="quote-form">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="quote-name">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="quote-name"
+                            placeholder="Your full name"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="quote-phone">Phone Number</label>
+
+                        <input
+                            type="tel"
+                            id="quote-phone"
+                            placeholder="Your phone number"
+                            required>
+                    </div>
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="quote-email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="quote-email"
+                            placeholder="Your email address"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="project-type">Project Type</label>
+
+                        <select id="project-type" required>
+                            <option value="">Select project type</option>
+                            <option value="Building Construction">Building Construction</option>
+                            <option value="Renovation and Remodeling">Renovation & Remodeling</option>
+                            <option value="Building Materials Supply">Building Materials Supply</option>
+                            <option value="Residential Construction">Residential Construction</option>
+                            <option value="Commercial Construction">Commercial Construction</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+                    <label for="project-location">Project Location</label>
+
+                    <input
+                        type="text"
+                        id="project-location"
+                        placeholder="Where will the project take place?"
+                        required>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="project-budget">Estimated Budget</label>
+
+                    <select id="project-budget" required>
+                        <option value="">Select your budget range</option>
+                        <option value="Below ₦1 million">Below ₦1 million</option>
+                        <option value="₦1 million - ₦5 million">₦1 million - ₦5 million</option>
+                        <option value="₦5 million - ₦10 million">₦5 million - ₦10 million</option>
+                        <option value="₦10 million - ₦50 million">₦10 million - ₦50 million</option>
+                        <option value="Above ₦50 million">Above ₦50 million</option>
+                        <option value="Not yet decided">Not yet decided</option>
+                    </select>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="project-details">Project Description</label>
+
+                    <textarea
+                        id="project-details"
+                        rows="6"
+                        placeholder="Describe your project and requirements..."
+                        required></textarea>
+                </div>
+
+
+                <button type="submit" class="quote-submit">
+                    Submit Quote Request
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- CTA -->
+    <section class="contact-cta">
+
+        <div class="cta-content">
+
+            <span>WE ARE READY TO HELP</span>
+
+            <h2>Let's Build Something Great Together</h2>
+
+            <p>
+                Have questions before requesting a quote?
+                Contact JOTO Construction Company Ltd today.
+            </p>
+
+            <a href="contact.html" class="cta-button">
+                Contact Us
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-about">
+                <h2>JOTO<span>.</span></h2>
+                <h4>CONSTRUCTION COMPANY LTD</h4>
+
+                <p>
+                    Professional construction, renovation and
+                    building materials supply solutions.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Our Services</h3>
+                <a href="services.html">Building Construction</a>
+                <a href="services.html">Renovations</a>
+                <a href="services.html">Materials Supply</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Contact Us</h3>
+                <p>Phone/WhatsApp: 07062986830</p>
+                <p>Address: Yenagoa, Bayelsa State, Nigeria</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © 2026 JOTO Construction Company Ltd.
+                All Rights Reserved.
+            </p>
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
