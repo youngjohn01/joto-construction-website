@@ -50,23 +50,27 @@ if (quoteForm) {
         const email = document.getElementById("quote-email").value.trim();
         const projectType = document.getElementById("project-type").value;
         const location = document.getElementById("project-location").value.trim();
-        const budget = document.getElementById("project-budget").value;
+        const budget = document.getElementById("project-budget").value || "Not specified";
         const details = document.getElementById("project-details").value.trim();
 
         const whatsappNumber = "2347062986830";
 
         const whatsappMessage =
             "Hello JOTO Construction Company Ltd!\n\n" +
-            "I would like to request a project quotation.\n\n" +
+            "I would like to make an enquiry about your services.\n\n" +
+
             "CLIENT DETAILS\n" +
             "Name: " + name + "\n" +
             "Phone: " + phone + "\n" +
             "Email: " + email + "\n\n" +
-            "PROJECT DETAILS\n" +
-            "Project Type: " + projectType + "\n" +
-            "Project Location: " + location + "\n" +
+
+            "ENQUIRY DETAILS\n" +
+            "Service Required: " + projectType + "\n" +
+            "Preferred Location: " + location + "\n" +
             "Estimated Budget: " + budget + "\n" +
-            "Description: " + details;
+            "Additional Details: " + details + "\n\n" +
+
+            "I look forward to hearing from you. Thank you.";
 
         const whatsappURL =
             "https://wa.me/" + whatsappNumber +
